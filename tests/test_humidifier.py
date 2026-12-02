@@ -101,3 +101,10 @@ async def test_init_entry_fails_if_config_is_missing(hass):
     except ValueError:
         pass
     m_add_entities.assert_not_called()
+
+
+def test_target_humidity_is_none_without_humidity_dp():
+    """Humidifiers with only mist level modes have no target humidity."""
+    entity = TuyaLocalHumidifier.__new__(TuyaLocalHumidifier)
+    entity._humidity_dp = None
+    assert entity.target_humidity is None

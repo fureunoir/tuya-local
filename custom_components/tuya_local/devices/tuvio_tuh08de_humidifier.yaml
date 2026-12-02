@@ -1,0 +1,65 @@
+name: Humidifier
+products:
+  - id: zvw6ud4c7iwqbqru
+    manufacturer: Tuvio
+    model: TUH08DE/TUH09DE
+entities:
+  - entity: humidifier
+    class: humidifier
+    dps:
+      - id: 1
+        name: switch
+        type: boolean
+      - id: 23
+        name: mode
+        type: string
+        mapping:
+          - dps_val: level_1
+            value: Low
+          - dps_val: level_2
+            value: Medium
+          - dps_val: level_3
+            value: High
+  - entity: light
+    translation_key: backlight
+    dps:
+      - id: 36
+        name: switch
+        type: boolean
+      - id: 6
+        name: effect
+        type: string
+        mapping:
+          - dps_val: gradient
+            value: Auto
+          - dps_val: white
+            value: White
+          - dps_val: Red
+            value: Red
+          - dps_val: purple
+            value: Purple
+          - dps_val: orange
+            value: Orange
+          - dps_val: cyan
+            value: Cyan
+          - dps_val: blue
+            value: Blue
+          - dps_val: green
+            value: Green
+          # Manual uses the RGB values in dps 15, 101 and 103
+          - dps_val: Manual
+            value: Manual
+            hidden: true
+  - entity: binary_sensor
+    translation_key: tank_empty
+    dps:
+      - id: 22
+        name: sensor
+        type: bitfield
+        mapping:
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 22
+        name: fault_code
+        type: bitfield

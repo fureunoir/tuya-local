@@ -232,8 +232,8 @@ KNOWN_DPS = {
         "optional": ["switch", "oscillate", "direction"],
     },
     "humidifier": {
-        "required": ["humidity"],
-        "optional": ["switch", "mode", "current_humidity"],
+        "required": [{"or": ["humidity", "mode"]}],
+        "optional": ["switch", "current_humidity"],
     },
     "infrared": {
         "required": ["send"],

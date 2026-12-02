@@ -642,6 +642,7 @@
 - SoleusAir AHU-2000L3 humidifier
 - Stadler Form Eva, Karl, Karl Big, Noah humidifiers
 - Tesla Smart humidifier
+- Tuvio TUH08DE/TUH09DE humidifier
 - Venta AH510 Original Connect humidifier
 - Wetair WAW-H1210LW humidifier
 - Wilfa Haze HU-400BC and Moist C HU-430CW humidifiers
